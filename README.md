@@ -1,8 +1,8 @@
 # Blue Paw Alibi
 
-![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)
-![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/tukangfitnah/blue-paw-alibi/rank.svg)
-![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/tukangfitnah/blue-paw-alibi/reward.svg)
+[![make.fun](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/tukangfitnah/blue-paw-alibi/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/tukangfitnah/blue-paw-alibi/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
 One flat illustration for make.fun's "One Image: The Cat Is Innocent" bounty.
 
